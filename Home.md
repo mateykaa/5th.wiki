@@ -5,4 +5,4 @@ Welcome to the 5th wiki!
 С помощью которого ученики и студенты решать задания, а преподаватели получать статистику.
 
 ## Связь:
-Cвязь с автором - tg @mateykaaa & ds mateyka#1133
+ - tg @mateykaaa & ds mateyka#1133
